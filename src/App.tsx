@@ -2,6 +2,7 @@ import { useState } from "react";
 import TimeSelector from "./components/TimeSelector";
 import DurationSelector from "./components/DurationSelector";
 import { calculateCheckoutTime } from "./utils/timeCalculator";
+import LiveOfficeTimer from "./components/LiveOfficeTimer";
 
 function App() {
   const [checkInHour, setCheckInHour] = useState(10);
@@ -60,6 +61,15 @@ function App() {
             onMinutesChange={setBreakMinutes}
           />
         </div>
+        <LiveOfficeTimer
+          checkInHour={checkInHour}
+          checkInMinute={checkInMinute}
+          checkInPeriod={checkInPeriod}
+          workingHours={workingHours}
+          workingMinutes={workingMinutes}
+          breakHours={breakHours}
+          breakMinutes={breakMinutes}
+        />
         <div>
           <label className="bg-red-200 w-fit py-1 px-3 rounded-2xl text-sm mb-2 block font-medium text-slate-950">
             Check-Out

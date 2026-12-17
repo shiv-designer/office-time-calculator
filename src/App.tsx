@@ -9,7 +9,7 @@ function App() {
   const [checkInMinute, setCheckInMinute] = useState(0);
   const [checkInPeriod, setCheckInPeriod] = useState<"AM" | "PM">("AM");
   const [workingHours, setWorkingHours] = useState(8);
-  const [workingMinutes, setWorkingMinutes] = useState(31);
+  const [workingMinutes, setWorkingMinutes] = useState(32);
   const [breakHours, setBreakHours] = useState(0);
   const [breakMinutes, setBreakMinutes] = useState(30);
 
